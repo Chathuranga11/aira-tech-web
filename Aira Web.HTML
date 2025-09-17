@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aira Tech - Premium Zoom Subscriptions in Sri Lanka</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#000000',
+                        secondary: '#FFD700',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.7) 100%);
+        }
+        .btn-gold {
+            background: linear-gradient(45deg, #FFD700 0%, #FFC000 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(255, 215, 0, 0.3);
+        }
+        .feature-icon {
+            background: linear-gradient(45deg, #FFD700 0%, #FFC000 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-primary text-white">
+    <!-- Navigation -->
+    <nav class="bg-primary border-b border-secondary/20 fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <div class="flex items-center">
+                            <img src="https://i.ibb.co/XrygT718/aira-logo.png" alt="Aira Tech Logo" class="h-10 mr-3">
+                            <div>
+                                <span class="text-secondary font-bold text-3xl">Aira Tech</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#" class="px-3 py-2 rounded-md text-sm font-medium text-white hover:text-secondary">Home</a>
+                        <a href="#pricing" class="px-3 py-2 rounded-md text-sm font-medium text-white hover:text-secondary" onclick="document.getElementById('pricing').scrollIntoView({behavior: 'smooth'})">Plans</a>
+                        <a href="#footer" class="px-3 py-2 rounded-md text-sm font-medium text-white hover:text-secondary" onclick="document.getElementById('footer').scrollIntoView({behavior: 'smooth'})">Support</a>
+                        <a href="https://wa.me/94714300800" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-md text-sm font-medium bg-secondary text-primary hover:bg-yellow-500">Buy Now</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-secondary hover:text-white hover:bg-gray-700 focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-screen flex items-center pt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6">Premium <span class="text-secondary">Zoom</span> Subscriptions</h1>
+                    <p class="text-lg md:text-xl text-gray-300 mb-8">Get the best Zoom plans in Sri Lanka with exclusive features and 24/7 support from Aira Tech.</p>
+                    <div class="flex space-x-4">
+                        <a href="#pricing" class="btn-gold px-8 py-3 rounded-md font-bold text-primary" onclick="document.getElementById('pricing').scrollIntoView({behavior: 'smooth'})">Get Started</a>
+                        <a href="https://api.whatsapp.com/send/?phone=714300800&text=Please send me more details about your zoom packages" target="_blank" rel="noopener noreferrer" class="border-2 border-secondary px-8 py-3 rounded-md font-bold text-secondary hover:bg-secondary/10">Learn More</a>
+                    </div>
+                </div>
+                <div data-aos="fade-left" class="relative">
+                    <div class="absolute -top-10 -left-10 w-64 h-64 bg-secondary/10 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+                    <div class="absolute -bottom-10 -right-10 w-64 h-64 bg-secondary/20 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
+                    <img src="http://static.photos/technology/1024x576/5" alt="Zoom Meeting" class="relative rounded-xl shadow-2xl border-2 border-secondary/30">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold mb-4">Why Choose <span class="text-secondary">Aira Tech</span></h2>
+                <p class="max-w-2xl mx-auto text-gray-400">We provide the best Zoom subscription experience in Sri Lanka with premium features and dedicated support.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-900 p-8 rounded-xl hover:border hover:border-secondary transition-all" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-4xl mb-6 feature-icon">
+                        <i data-feather="zap"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Instant Activation</h3>
+                    <p class="text-gray-400">Get your Zoom account activated immediately after payment with no delays.</p>
+                </div>
+                <div class="bg-gray-900 p-8 rounded-xl hover:border hover:border-secondary transition-all" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-4xl mb-6 feature-icon">
+                        <i data-feather="headphones"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">24/7 Support</h3>
+                    <p class="text-gray-400">Our dedicated support team is available round the clock to assist you.</p>
+                </div>
+                <div class="bg-gray-900 p-8 rounded-xl hover:border hover:border-secondary transition-all" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-4xl mb-6 feature-icon">
+                        <i data-feather="dollar-sign"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Best Prices</h3>
+                    <p class="text-gray-400">We offer the most competitive pricing for Zoom subscriptions in Sri Lanka.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold mb-4">Our <span class="text-secondary">Pricing</span> Plans</h2>
+                <p class="max-w-2xl mx-auto text-gray-400">Choose the perfect plan for your needs. All plans come with full features.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-primary p-8 rounded-xl border border-gray-800" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-xl font-bold mb-2">Pro</h3>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold text-secondary">LKR 2,200</span>
+                        <span class="text-gray-400">upwards/month</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-secondary mr-2"></i>
+                            <span>Up to 100 participants</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-secondary mr-2"></i>
+                            <span>Unlimited Meetings</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-secondary mr-2"></i>
+                            <span>Cloud Recording (10GB)</span>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/+94714300800" target="_blank" rel="noopener noreferrer" class="btn-gold w-full py-3 rounded-md font-bold text-primary text-center block">Get Started</a>
+                </div>
+                <div class="bg-primary p-8 rounded-xl border-2 border-secondary relative" data-aos="fade-up" data-aos-delay="200">
+                    <div class="absolute top-0 right-0 bg-secondary text-primary px-4 py-1 rounded-bl-lg font-bold">Popular</div>
+                    <h3 class="text-xl font-bold mb-2">Business</h3>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold text-secondary">LKR 6,900</span>
+                        <span class="text-gray-400">upwards/month</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-secondary mr-2"></i>
+                            <span>Up to 300 participants</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-secondary mr-2"></i>
+                            <span>Unlimited Meetings</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-secondary mr-2"></i>
+                            <span>Cloud recording (10GB)</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-secondary mr-2"></i>
+                            <span>Simultaneous Meetings</span>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/+94714300800" target="_blank" rel="noopener noreferrer" class="btn-gold w-full py-3 rounded-md font-bold text-primary text-center block">Get Started</a>
+                </div>
+                <div class="bg-primary p-8 rounded-xl border border-gray-800" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="text-xl font-bold mb-2">Unlimited Cloud</h3>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold text-secondary">LKR 14,000</span>
+                        <span class="text-gray-400">/month</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-secondary mr-2"></i>
+                            <span>Up to 500 participants</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-secondary mr-2"></i>
+                            <span>Unlimited Meetings</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-secondary mr-2"></i>
+                            <span>Unlimited Cloud Recording</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-secondary mr-2"></i>
+                            <span>Simultaneous Meetings</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="check" class="text-secondary mr-2"></i>
+                            <span>1080P Streaming</span>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/+94714300800" target="_blank" rel="noopener noreferrer" class="btn-gold w-full py-3 rounded-md font-bold text-primary text-center block">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold mb-4">What Our <span class="text-secondary">Clients</span> Say</h2>
+                <p class="max-w-2xl mx-auto text-gray-400">Don't just take our word for it. Here's what our customers have to say.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-900 p-8 rounded-xl" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/1" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Nimal Perera</h4>
+                            <p class="text-sm text-gray-400">CEO, Colombo Tech</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">"Aira Tech provided excellent service with quick activation. Their support team is very responsive and helpful."</p>
+                    <div class="flex mt-4 text-secondary">
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                </div>
+                <div class="bg-gray-900 p-8 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/2" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Kamala Silva</h4>
+                            <p class="text-sm text-gray-400">Director, Edu Lanka</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">"We've been using Aira Tech's Zoom subscriptions for our online classes. The service is reliable and the pricing is very competitive."</p>
+                    <div class="flex mt-4 text-secondary">
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                </div>
+                <div class="bg-gray-900 p-8 rounded-xl" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/3" alt="Client" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Sunil Fernando</h4>
+                            <p class="text-sm text-gray-400">Manager, SL Connect</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">"The business plan from Aira Tech has all the features we need for our corporate meetings. Highly recommended for businesses in Sri Lanka."</p>
+                    <div class="flex mt-4 text-secondary">
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                        <i data-feather="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-primary to-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div data-aos="fade-up">
+                <h2 class="text-3xl font-bold mb-6">Ready to Upgrade Your <span class="text-secondary">Zoom</span> Experience?</h2>
+                <p class="max-w-2xl mx-auto text-gray-300 mb-8">Join hundreds of satisfied customers in Sri Lanka who trust Aira Tech for their Zoom subscriptions.</p>
+                <a href="https://wa.me/+94714300800" target="_blank" rel="noopener noreferrer" class="btn-gold px-8 py-3 rounded-md font-bold text-primary inline-block">Get Started Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-gray-900 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-secondary">Aira Tech</h3>
+                    <p class="text-gray-400">Providing premium Zoom subscriptions in Sri Lanka with excellent customer support.</p>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="https://www.facebook.com/share/1Ak7JkCvBQ/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-secondary"><i data-feather="facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-secondary"><i data-feather="instagram"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-secondary" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">Home</a></li>
+                        <li><a href="#pricing" class="text-gray-400 hover:text-secondary" onclick="document.getElementById('pricing').scrollIntoView({behavior: 'smooth'})">Pricing</a></li>
+                        <li><a href="#footer" class="text-gray-400 hover:text-secondary" onclick="document.getElementById('footer').scrollIntoView({behavior: 'smooth'})">Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Legal</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-secondary">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-secondary">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-secondary">Refund Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact Us</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i data-feather="mail" class="mr-2 w-4 h-4"></i>
+                            <span>info@airatech.lk</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="phone" class="mr-2 w-4 h-4"></i>
+                            <a href="https://wa.me/+94714300800" target="_blank" rel="noopener noreferrer" class="hover:text-secondary">+94 714 300 800</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i data-feather="map-pin" class="mr-2 w-4 h-4"></i>
+                            <span>Colombo, Sri Lanka</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500">
+                <p>© 2023 Aira Tech. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button onclick="topFunction()" id="backToTopBtn" class="fixed bottom-8 right-8 bg-secondary text-primary p-3 rounded-full shadow-lg hover:bg-yellow-500 transition-all hidden">
+        <i data-feather="arrow-up"></i>
+    </button>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: false
+        });
+        feather.replace();
+
+        // Back to Top Button
+        const backToTopBtn = document.getElementById("backToTopBtn");
+        
+        window.onscroll = function() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                backToTopBtn.classList.remove("hidden");
+                anime({
+                    targets: backToTopBtn,
+                    translateY: [-10, 0],
+                    opacity: [0, 1],
+                    easing: 'easeOutQuad',
+                    duration: 500
+                });
+            } else {
+                backToTopBtn.classList.add("hidden");
+            }
+
+            // Animate elements on scroll
+            const scrollY = window.scrollY;
+            const windowHeight = window.innerHeight;
+            
+            document.querySelectorAll('[data-aos]').forEach(el => {
+                const elTop = el.getBoundingClientRect().top;
+                const elBottom = el.getBoundingClientRect().bottom;
+                
+                if (elTop < windowHeight * 0.75 && elBottom > 0) {
+                    if (!el.classList.contains('animated')) {
+                        el.classList.add('animated');
+                        anime({
+                            targets: el,
+                            translateY: [50, 0],
+                            opacity: [0, 1],
+                            easing: 'easeOutQuad',
+                            duration: 800
+                        });
+                    }
+                } else {
+                    el.classList.remove('animated');
+                }
+            });
+        };
+
+        function topFunction() {
+            anime({
+                targets: 'html, body',
+                scrollTop: 0,
+                duration: 800,
+                easing: 'easeInOutQuad'
+            });
+        }
+
+        // Initial animation for hero section
+        anime({
+            targets: '.hero-gradient h1, .hero-gradient p, .hero-gradient .flex',
+            translateY: [50, 0],
+            opacity: [0, 1],
+            delay: anime.stagger(100),
+            easing: 'easeOutQuad',
+            duration: 800
+        });
+
+        // Hover animations for buttons
+        document.querySelectorAll('a.btn-gold').forEach(btn => {
+            btn.addEventListener('mouseenter', () => {
+                anime({
+                    targets: btn,
+                    scale: 1.05,
+                    duration: 200
+                });
+            });
+            btn.addEventListener('mouseleave', () => {
+                anime({
+                    targets: btn,
+                    scale: 1,
+                    duration: 200
+                });
+            });
+        });
+    </script>
+</body>
+</html>
